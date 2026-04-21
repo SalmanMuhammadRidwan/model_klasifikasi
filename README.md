@@ -33,10 +33,22 @@ Pembuatan model klasifikasi dilakukan dengan melatih data menggunakan tiga algor
 
 ## 4. Melakukan Evaluasi (Evaluation)
 
-[cite_start]Setiap model dievaluasi kinerjanya menggunakan metrik pengujian statistik terhadap _Testing set_[cite: 134]. Metrik yang dikomparasikan meliputi:
+Setiap model dievaluasi kinerjanya menggunakan metrik pengujian statistik terhadap _Testing set_. Metrik yang dikomparasikan meliputi:
 
-- [cite_start]**Accuracy Score:** Persentase tebakan klasifikasi yang benar secara keseluruhan[cite: 126].
-- [cite_start]**Classification Report:** Menampilkan nilai _Precision_, _Recall_, dan _F1-Score_ untuk menganalisis akurasi per kelas[cite: 129, 132].
-- [cite_start]**Confusion Matrix:** Memvisualisasikan _True Positives_, _True Negatives_, _False Positives_, dan _False Negatives_ menggunakan _heatmap_ untuk melihat di mana model sering melakukan kesalahan prediksi[cite: 137, 138].
+- **Accuracy Score:** Persentase tebakan klasifikasi yang benar secara keseluruhan.
+- **Classification Report:** Menampilkan nilai _Precision_, _Recall_, dan _F1-Score_ untuk menganalisis akurasi per kelas.
+- **Confusion Matrix:** Memvisualisasikan _True Positives_, _True Negatives_, _False Positives_, dan _False Negatives_ menggunakan _heatmap_ untuk melihat di mana model sering melakukan kesalahan prediksi.
+
+**Decision Tree**
+<img width="558" height="295" alt="image" src="https://github.com/user-attachments/assets/04758b5a-6fe8-44f5-991f-27eaec60b3c9" />
+<img width="450" height="393" alt="image" src="https://github.com/user-attachments/assets/02e37e57-ed4f-41f5-b4e8-9923c55eaa02" />
+
+**Naive Bayes**
+<img width="571" height="289" alt="image" src="https://github.com/user-attachments/assets/c2a7e0c4-a050-4469-888e-51c60f474d2f" />
+<img width="450" height="393" alt="image" src="https://github.com/user-attachments/assets/418466a3-f78c-443f-8ac0-c507ec600f8a" />
+
+**Support Vector Machine (SVM)**
+<img width="563" height="289" alt="image" src="https://github.com/user-attachments/assets/c31c03dd-246f-42c8-8c1f-eed0cd4482a5" />
+<img width="450" height="393" alt="image" src="https://github.com/user-attachments/assets/1d486e2c-bf2e-4b6a-8f2e-1b31c9ce71c8" />
 
 Berdasarkan hasil pengujian di Python, dapat ditarik kesimpulan model mana yang memiliki tingkat akurasi dan metrik evaluasi terbaik untuk memecahkan permasalahan klasifikasi biner ini.
